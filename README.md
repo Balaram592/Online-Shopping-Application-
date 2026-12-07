@@ -8,4 +8,4 @@ To provide a simple and secure platform where customers can browse products, pla
 - Product catalogue with search and filters
 - Shopping cart
 - Secure online payment
-- Order tracking and history
+- Order tracking and history 
